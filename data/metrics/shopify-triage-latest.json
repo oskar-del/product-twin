@@ -1,283 +1,283 @@
 {
-  "generated_at": "2026-12-01T21:04:27.159Z",
-  "input_candidates": 14745,
-  "triaged_candidates": 14745,
+  "generated_at": "2026-12-04T13:48:31.564Z",
+  "input_candidates": 14755,
+  "triaged_candidates": 14755,
   "classified_categories": 55,
   "by_category": {
     "FFE.SEATING.SOFA": {
-      "count": 411,
+      "count": 459,
       "top_quality": 0.7393,
-      "average_quality": 0.7294
+      "average_quality": 0.7305
     },
     "FFE.SEATING.LOUNGE": {
-      "count": 536,
+      "count": 497,
       "top_quality": 0.7393,
-      "average_quality": 0.7341
+      "average_quality": 0.7345
     },
     "FFE.SEATING.DINING": {
-      "count": 337,
-      "top_quality": 0.7393,
-      "average_quality": 0.7351
-    },
-    "FFE.SEATING.STOOL": {
       "count": 350,
       "top_quality": 0.7393,
-      "average_quality": 0.7366
+      "average_quality": 0.7345
     },
-    "FFE.TABLE.COFFEE": {
-      "count": 536,
-      "top_quality": 0.7393,
-      "average_quality": 0.7338
-    },
-    "FFE.TABLE.SIDE": {
-      "count": 518,
-      "top_quality": 0.7393,
-      "average_quality": 0.7341
-    },
-    "FFE.BEDSIDE": {
-      "count": 372,
-      "top_quality": 0.7393,
-      "average_quality": 0.7336
-    },
-    "FFE.TABLE.DINING": {
-      "count": 374,
-      "top_quality": 0.7393,
-      "average_quality": 0.7354
-    },
-    "FFE.TABLE.DESK": {
-      "count": 363,
-      "top_quality": 0.7393,
-      "average_quality": 0.7369
-    },
-    "FFE.STORAGE": {
-      "count": 397,
+    "FFE.SEATING.STOOL": {
+      "count": 349,
       "top_quality": 0.7393,
       "average_quality": 0.7367
     },
-    "FFE.BEDS": {
-      "count": 389,
+    "FFE.TABLE.COFFEE": {
+      "count": 547,
       "top_quality": 0.7393,
-      "average_quality": 0.7309
+      "average_quality": 0.7339
+    },
+    "FFE.TABLE.SIDE": {
+      "count": 531,
+      "top_quality": 0.7393,
+      "average_quality": 0.7338
+    },
+    "FFE.TABLE.DESK": {
+      "count": 356,
+      "top_quality": 0.7393,
+      "average_quality": 0.7365
+    },
+    "FFE.BEDSIDE": {
+      "count": 375,
+      "top_quality": 0.7393,
+      "average_quality": 0.734
+    },
+    "FFE.TABLE.DINING": {
+      "count": 386,
+      "top_quality": 0.7393,
+      "average_quality": 0.7348
+    },
+    "FFE.STORAGE": {
+      "count": 396,
+      "top_quality": 0.7393,
+      "average_quality": 0.736
+    },
+    "FFE.BEDS": {
+      "count": 380,
+      "top_quality": 0.7393,
+      "average_quality": 0.7307
     },
     "FFE.RUGS": {
-      "count": 546,
+      "count": 543,
       "top_quality": 0.7393,
-      "average_quality": 0.7379
+      "average_quality": 0.7372
     },
     "FFE.MIRRORS": {
-      "count": 376,
+      "count": 358,
       "top_quality": 0.7393,
-      "average_quality": 0.7318
+      "average_quality": 0.732
     },
     "OUTDOOR_FFE.SOFA": {
-      "count": 384,
+      "count": 348,
       "top_quality": 0.7393,
-      "average_quality": 0.7328
+      "average_quality": 0.7353
     },
     "OUTDOOR_FFE.LOUNGE_CHAIR": {
-      "count": 343,
-      "top_quality": 0.7393,
-      "average_quality": 0.7373
-    },
-    "OUTDOOR_FFE.DINING_CHAIR": {
-      "count": 316,
-      "top_quality": 0.7393,
-      "average_quality": 0.7344
-    },
-    "OUTDOOR_FFE.SUNLOUNGER": {
-      "count": 379,
-      "top_quality": 0.7393,
-      "average_quality": 0.7382
-    },
-    "OUTDOOR_FFE.TABLE": {
       "count": 335,
       "top_quality": 0.7393,
-      "average_quality": 0.7321
+      "average_quality": 0.7364
+    },
+    "OUTDOOR_FFE.SUNLOUNGER": {
+      "count": 383,
+      "top_quality": 0.7393,
+      "average_quality": 0.738
+    },
+    "OUTDOOR_FFE.DINING_CHAIR": {
+      "count": 336,
+      "top_quality": 0.7393,
+      "average_quality": 0.735
+    },
+    "OUTDOOR_FFE.TABLE": {
+      "count": 358,
+      "top_quality": 0.7393,
+      "average_quality": 0.7345
     },
     "OUTDOOR_FFE.UMBRELLA": {
-      "count": 372,
+      "count": 384,
       "top_quality": 0.7393,
-      "average_quality": 0.7387
+      "average_quality": 0.7378
     },
     "ELECTRICAL.LUMINAIRES.PENDANT": {
-      "count": 574,
+      "count": 552,
       "top_quality": 0.7393,
-      "average_quality": 0.7379
+      "average_quality": 0.7375
     },
     "ELECTRICAL.LUMINAIRES.WALL": {
-      "count": 387,
+      "count": 396,
       "top_quality": 0.7393,
-      "average_quality": 0.7388
+      "average_quality": 0.7377
     },
     "ELECTRICAL.LUMINAIRES.FLOOR": {
-      "count": 382,
-      "top_quality": 0.7393,
-      "average_quality": 0.7379
-    },
-    "ELECTRICAL.LUMINAIRES.TABLE": {
-      "count": 394,
+      "count": 378,
       "top_quality": 0.7393,
       "average_quality": 0.7368
     },
+    "ELECTRICAL.LUMINAIRES.TABLE": {
+      "count": 381,
+      "top_quality": 0.7393,
+      "average_quality": 0.7353
+    },
     "BATH.BASINS": {
-      "count": 197,
+      "count": 198,
       "top_quality": 0.7393,
       "average_quality": 0.7386
     },
     "BATH.TAPS": {
-      "count": 191,
+      "count": 195,
       "top_quality": 0.7393,
-      "average_quality": 0.7391
+      "average_quality": 0.739
     },
     "KITCHEN.TAPS": {
-      "count": 192,
+      "count": 197,
       "top_quality": 0.7393,
       "average_quality": 0.7393
     },
     "BATH.SHOWERS": {
-      "count": 199,
+      "count": 200,
       "top_quality": 0.7393,
-      "average_quality": 0.739
+      "average_quality": 0.7393
     },
     "BATH.VANITIES": {
-      "count": 194,
+      "count": 193,
       "top_quality": 0.7393,
       "average_quality": 0.739
     },
     "KITCHEN.SINKS": {
-      "count": 199,
+      "count": 196,
       "top_quality": 0.7393,
-      "average_quality": 0.7367
+      "average_quality": 0.7371
     },
     "KITCHEN.COOKING": {
       "count": 200,
       "top_quality": 0.7393,
-      "average_quality": 0.7384
+      "average_quality": 0.7386
     },
     "KITCHEN.REFRIGERATION": {
-      "count": 194,
+      "count": 198,
       "top_quality": 0.7393,
-      "average_quality": 0.7382
+      "average_quality": 0.7386
     },
     "FINISHES.TILE": {
-      "count": 295,
+      "count": 298,
       "top_quality": 0.7393,
-      "average_quality": 0.738
+      "average_quality": 0.7373
     },
     "FINISHES.STONE": {
-      "count": 133,
+      "count": 134,
       "top_quality": 0.7393,
-      "average_quality": 0.7393
+      "average_quality": 0.7388
     },
     "FINISHES.PAINT": {
       "count": 200,
       "top_quality": 0.7393,
-      "average_quality": 0.7346
+      "average_quality": 0.734
     },
     "FINISHES.WALLCOVERING": {
-      "count": 198,
-      "top_quality": 0.7393,
-      "average_quality": 0.7393
-    },
-    "OPENINGS.HARDWARE": {
-      "count": 185,
-      "top_quality": 0.7393,
-      "average_quality": 0.7324
-    },
-    "OPENINGS.WINDOWS": {
-      "count": 87,
-      "top_quality": 0.7393,
-      "average_quality": 0.7386
-    },
-    "ELECTRICAL.SWITCHES": {
-      "count": 192,
-      "top_quality": 0.7393,
-      "average_quality": 0.7393
-    },
-    "POOL.LIGHTING": {
-      "count": 164,
-      "top_quality": 0.7393,
-      "average_quality": 0.7393
-    },
-    "POOL.PUMPS": {
-      "count": 187,
-      "top_quality": 0.7393,
-      "average_quality": 0.7387
-    },
-    "POOL.FILTRATION": {
-      "count": 190,
-      "top_quality": 0.7393,
-      "average_quality": 0.7388
-    },
-    "POOL.TREATMENT": {
       "count": 199,
       "top_quality": 0.7393,
       "average_quality": 0.7393
     },
-    "POOL.PIPE": {
-      "count": 84,
+    "OPENINGS.HARDWARE": {
+      "count": 187,
       "top_quality": 0.7393,
-      "average_quality": 0.7384
+      "average_quality": 0.7335
     },
-    "PLUMBING.PIPE": {
-      "count": 136,
-      "top_quality": 0.7393,
-      "average_quality": 0.7343
-    },
-    "POOL.FITTINGS": {
-      "count": 68,
+    "OPENINGS.WINDOWS": {
+      "count": 91,
       "top_quality": 0.7393,
       "average_quality": 0.7393
     },
-    "PLUMBING.VALVES": {
-      "count": 99,
+    "ELECTRICAL.SWITCHES": {
+      "count": 187,
       "top_quality": 0.7393,
-      "average_quality": 0.7348
+      "average_quality": 0.7393
     },
-    "STRUCTURE.CONCRETE": {
-      "count": 143,
+    "POOL.LIGHTING": {
+      "count": 154,
+      "top_quality": 0.7393,
+      "average_quality": 0.7393
+    },
+    "POOL.PUMPS": {
+      "count": 192,
+      "top_quality": 0.7393,
+      "average_quality": 0.7384
+    },
+    "POOL.FILTRATION": {
+      "count": 189,
+      "top_quality": 0.7393,
+      "average_quality": 0.7388
+    },
+    "POOL.TREATMENT": {
+      "count": 193,
       "top_quality": 0.7393,
       "average_quality": 0.7391
     },
-    "STRUCTURE.MASONRY": {
-      "count": 98,
+    "POOL.PIPE": {
+      "count": 83,
       "top_quality": 0.7393,
-      "average_quality": 0.7303
+      "average_quality": 0.7384
     },
-    "ENVELOPE.INSULATION": {
-      "count": 99,
+    "POOL.FITTINGS": {
+      "count": 74,
       "top_quality": 0.7393,
-      "average_quality": 0.7271
+      "average_quality": 0.7393
     },
-    "ENVELOPE.WATERPROOFING": {
-      "count": 89,
+    "PLUMBING.PIPE": {
+      "count": 139,
+      "top_quality": 0.7393,
+      "average_quality": 0.7311
+    },
+    "PLUMBING.VALVES": {
+      "count": 100,
       "top_quality": 0.7393,
       "average_quality": 0.7365
     },
-    "HVAC.HEAT_PUMPS": {
-      "count": 184,
-      "top_quality": 0.7393,
-      "average_quality": 0.7377
-    },
-    "ENERGY.SOLAR.PANEL": {
-      "count": 289,
-      "top_quality": 0.7393,
-      "average_quality": 0.733
-    },
-    "ENERGY.SOLAR.INVERTER": {
-      "count": 238,
-      "top_quality": 0.7393,
-      "average_quality": 0.7208
-    },
-    "ENERGY.SOLAR.MOUNTING": {
-      "count": 87,
+    "STRUCTURE.CONCRETE": {
+      "count": 144,
       "top_quality": 0.7393,
       "average_quality": 0.7378
     },
-    "ENERGY.BATTERY": {
-      "count": 164,
+    "STRUCTURE.MASONRY": {
+      "count": 100,
       "top_quality": 0.7393,
-      "average_quality": 0.7373
+      "average_quality": 0.7308
+    },
+    "ENVELOPE.INSULATION": {
+      "count": 97,
+      "top_quality": 0.7393,
+      "average_quality": 0.7155
+    },
+    "ENVELOPE.WATERPROOFING": {
+      "count": 88,
+      "top_quality": 0.7393,
+      "average_quality": 0.7383
+    },
+    "HVAC.HEAT_PUMPS": {
+      "count": 189,
+      "top_quality": 0.7393,
+      "average_quality": 0.7363
+    },
+    "ENERGY.SOLAR.PANEL": {
+      "count": 290,
+      "top_quality": 0.7393,
+      "average_quality": 0.7342
+    },
+    "ENERGY.SOLAR.INVERTER": {
+      "count": 222,
+      "top_quality": 0.7393,
+      "average_quality": 0.7154
+    },
+    "ENERGY.BATTERY": {
+      "count": 167,
+      "top_quality": 0.7393,
+      "average_quality": 0.7387
+    },
+    "ENERGY.SOLAR.MOUNTING": {
+      "count": 83,
+      "top_quality": 0.7393,
+      "average_quality": 0.7377
     }
   },
   "storage_policy": "triage_payload_ephemeral_not_cached",
