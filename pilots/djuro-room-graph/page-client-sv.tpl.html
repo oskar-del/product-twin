@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><title>Djurö · Sällskapsplanet · inredning från riktiga produkter</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:14mm 14mm 16mm}
+:root{--ink:#1d221e;--mut:#5d665f;--line:#e2e6df;--sage:#7f9a7c;--sagef:#eef3ec;--pine:#c99a62;--brick:#b2502f;--band:#2f3d31}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:10.5pt/1.5 Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;font-weight:650;line-height:1.08;margin:0}
+h1{font-size:26pt}h2{font-size:15pt;margin:0 0 4px}
+a{color:inherit;text-decoration:none}small{display:block;color:var(--mut);font-size:8.5pt;line-height:1.35}
+.cover{background:var(--band);color:#eef2ea;padding:22px 24px;border-radius:6px}
+.cover p{color:#c9d2c7;margin:10px 0 0;max-width:62ch}
+.hero{width:100%;max-height:118mm;object-fit:cover;display:block;border-radius:6px;margin:14px 0}
+.k{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 14px}
+.k div{background:var(--sagef);padding:12px 14px;border-radius:6px}.k b{display:block;font:700 17pt/1.1 "Inter Tight"}.k span{font-size:8.5pt;color:var(--mut)}
+section{margin-top:18px}
+.lead{color:var(--mut);margin:0 0 8px}
+.cov{display:flex;height:22px;border-radius:4px;overflow:hidden;font-size:8.5pt;font-weight:600;margin:8px 0 4px}
+.cov div{display:flex;align-items:center;padding:0 8px;color:#fff;white-space:nowrap}
+.good-b{background:var(--sage)}.size-b{background:#9aa79a}.stand-b{background:var(--pine)}.gap-b{background:var(--brick)}
+.chip{display:inline-block;font-size:7.5pt;font-weight:600;padding:1px 7px;border-radius:99px;margin:3px 0 1px;color:#fff}
+.chip.good{background:var(--sage)}.chip.size{background:#8c998c}.chip.standin{background:var(--pine)}.chip.gap{background:var(--brick)}
+.fr{display:grid;grid-template-columns:1.6fr .8fr 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:center;break-inside:avoid}
+.fn b{display:block}.fn a{font-size:9pt}.fq{color:var(--mut);font-size:9.5pt}
+.fb{display:flex;align-items:center;gap:8px}.fb i{display:block;height:9px;background:var(--sage);border-radius:2px;min-width:2px}.fb span{font-weight:600;white-space:nowrap}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top;font-size:9.5pt}
+tr{break-inside:avoid}th{font-size:8.5pt;color:var(--mut);font-weight:500;border:0}td.n,th.n{text-align:right;white-space:nowrap;font-weight:600}td.n small{font-weight:400}
+table{table-layout:fixed}th:nth-child(1){width:22%}th:nth-child(2){width:33%}th:nth-child(3){width:31%}th:nth-child(4){width:14%}
+tr.tot td{font-weight:700;font-size:11pt;border-top:2px solid var(--ink)}
+.pb{break-before:page}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.two img{width:100%;border-radius:6px}
+ol{padding-left:18px;margin:6px 0 0}li{margin:0 0 8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.steps div{border-top:3px solid var(--sage);padding:8px 0 0}.steps b{display:block;margin-bottom:2px}
+footer{margin-top:18px;font-size:8pt;color:var(--mut)}
+</style></head><body>
+<div class="cover">
+<h1>Sällskapsplanet, inrett med riktiga produkter</h1>
+<p>Rumsstudien för Djurö 4:147 kopplad till verkliga produkter från svenska butiker: golv, kakel, sten, möbler, lampor och textilier. Ytorna är uppmätta direkt i 3D-modellen och golv- och kakelpriserna hämtade från butikernas sidor den 16 december 2026.</p>
+</div>
+<img class="hero" src="{{TOP}}" alt="Sällskapsplanet uppifrån">
+<div class="k">
+<div><b>{{TOTAL}}</b><span>hela rummet, ytskikt och inredning</span></div>
+<div><b>{{TF}}</b><span>ytskikt: golv, kakel, sten, däck</span></div>
+<div><b>{{TP}}</b><span>möbler, lampor och textilier</span></div>
+</div>
+<div class="cov">
+<div class="good-b" style="flex:{{GOOD}}">{{GOOD}} matchar</div>
+<div class="size-b" style="flex:{{SIZE}}">{{SIZE}} mått saknas</div>
+<div class="stand-b" style="flex:{{STAND}}">{{STAND}} ersättare</div>
+<div class="gap-b" style="flex:{{GAP}}">{{GAP}} saknas</div>
+</div>
+<small>{{BUY}} av {{N}} delar i rummet går att köpa i dag. Matchar: rätt typ och mått inom 10 %. Mått saknas: rätt typ, men butiken anger inga mått. Ersättare: närmaste produkt, skiljer sig på en viktig punkt. Saknas: ingen lämplig produkt ännu.</small>
+
+<section class="pb">
+<h2>Ytskikt, prissatta per uppmätt kvadratmeter</h2>
+<p class="lead">Varje material i modellen är mätt för sig, så golvet räknas en gång och inte brädornas kanter.</p>
+{{FIN}}
+</section>
+
+<section>
+<h2>Möbler, lampor och textilier</h2>
+<p class="lead">Varje plats i modellen fylld efter typ och sedan storlek.</p>
+<table>
+<thead><tr><th>I modellen</th><th>Produkt</th><th>Hur nära</th><th class="n">Pris</th></tr></thead>
+<tbody>{{PCS}}<tr class="tot"><td colspan="3">Möbler, lampor och textilier</td><td class="n">{{TP}}</td></tr></tbody>
+</table>
+</section>
+
+<section class="pb two">
+<div>
+<h2>Vad det här betyder</h2>
+<ol>
+<li><b>Modellen blir en inköpslista.</b> Varje yta och möbel i 3D-modellen har ett namn och ett mått, och kan därför kopplas till en riktig produkt med pris.</li>
+<li><b>Kostnaden följer designen.</b> Byts golvet eller växer rummet räknas beloppet om direkt från modellen.</li>
+<li><b>Luckorna är konkreta.</b> Innertakspanel och trätrall kräver en trävaruleverantör, bänkskivan en stenleverantör. Fönsterbänkens dyna sys på mått.</li>
+</ol>
+</div>
+<img src="{{EYE}}" alt="Vy från matbordet mot gavelfönstret">
+</section>
+<section>
+<h2>Nästa steg</h2>
+<div class="steps">
+<div><b>1 · Hela huset</b>Samma genomgång för alla rum i Djurö-huset, med en samlad kostnad för ytskikt och inredning.</div>
+<div><b>2 · Välj i modellen</b>Klicka på en möbel när du går runt i 3D-modellen och se pris och alternativ direkt.</div>
+<div><b>3 · Fler leverantörer</b>Trä, sten och vitvaror kopplas in så att luckorna i listan stängs.</div>
+</div>
+</section>
+<footer>Priser för möbler och textilier från butikernas produktflöden (hösten 2026) och kan ha ändrats; lagerstatus och leverans är inte kontrollerade. Väggfärg ingår inte. Underlag: Djurö 4:147 · Rumsstudie Sällskapsplanet.</footer>
+</body></html>
