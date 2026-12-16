@@ -37,7 +37,7 @@ for k, a in area.items():
     p = d['finishes'][k]['live_pick']; c = a * p['live_kr_per_m2']; floor_cost += c; comm += c * .03; merch['golvpoolen'] += c
     fl_rows.append((k, a, p, c))
 total = furn + floor_cost; n = sum(cnt.values())
-TR = {'Ekgolv': 'Oak floor, dry rooms', 'Klinker': 'Porcelain tile, wet rooms', 'Utomhusplattor': 'Deck tiles, terrace and patio'}
+TR = {'Ekgolv': 'Oak floor, dry rooms', 'Klinker': 'Porcelain tile, wet rooms', 'Utomhusplattor': 'Outdoor porcelain tile, terrace and patio'}
 maxc = max(c for *_, c in fl_rows)
 fin = ''.join(f'''<div class="fr"><div class="fn"><b>{TR[k]}</b><a href="{e(url(p))}">{e(p['title'])}</a><small>Golvpoolen · {kr(p['live_kr_per_m2'])}/m² today</small></div>
 <div class="fq">{a:.1f} m²</div><div class="fb"><i style="width:{c/maxc*75:.1f}%"></i><span>{kr(c)}</span></div></div>''' for k, a, p, c in sorted(fl_rows, key=lambda x: -x[3]))

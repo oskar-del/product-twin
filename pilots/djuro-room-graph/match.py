@@ -26,37 +26,37 @@ def dims_from_title(t):
 
 T = [  # key, label (sv), kind, qty/area, catalogs, must (all), any (one of), avoid, size target mm (w,d,h or None), note
  dict(k='floor', label='Golv · breda furutiljor, fem toner', kind='finish', m2=up('Tilja • ton 1','Tilja • ton 2','Tilja • ton 3','Tilja • ton 4','Tilja • ton 5'),
-      cats=['golvpoolen'], must=['furu'], any=['parkett','trägolv','golvplank','plank'], avoid=['list','lim','spik','skruv','underlag','tröskel','rengör','sockel','olja 1','lack 1'], prefer=['xxl','bred','naturolja','vit','lut','pearl'], size=None),
+      cats=['golvpoolen'], must=['furu'], any=['parkett','trägolv','golvplank','plank'], avoid=['list','lim','spik','skruv','underlag','tröskel','rengör','sockel','olja 1','lack 1','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['xxl','bred','naturolja','vit','lut','pearl'], size=None),
  dict(k='ceiling', label='Innertak · vitlaserad furupanel', kind='finish', m2=M2.get('Takpanel • vitlaserad furu',{}).get('down',0),
-      cats=['golvpoolen'], any=['takpanel','panel furu','innertak','pärlspont'], avoid=['list','skruv','badrumspanel','våtrum','vägg'], size=None),
+      cats=['golvpoolen'], any=['takpanel','panel furu','innertak','pärlspont'], avoid=['list','skruv','badrumspanel','våtrum','vägg','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size=None),
  dict(k='fireplace_tile', label='Kakel · grönvit glasyr (öppen spis)', kind='finish', m2=side('Kakel • grönvit glasyr'),
-      cats=['golvpoolen'], must=['kakel'], any=['grön','green','salvia','mint','oliv'], avoid=['list','fog','lim','dekor kit'], size=None),
+      cats=['golvpoolen'], must=['kakel'], any=['grön','green','salvia','mint','oliv'], avoid=['list','fog','lim','dekor kit','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size=None),
  dict(k='limestone', label='Bänkskiva · slipad kalksten', kind='finish', m2=up('Slipad kalksten'),
-      cats=['golvpoolen'], any=['kalksten','limestone'], avoid=['fog','impregnering','rengöring'], size=None),
+      cats=['golvpoolen'], any=['kalksten','limestone'], avoid=['fog','impregnering','rengöring','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size=None),
  dict(k='decking', label='Däck · vädergrå trall', kind='finish', m2=up('Trall • vädergrå'),
       cats=['vidaxl-outdoor','golvpoolen'], must=['trall'], any=['trall'], avoid=['skruv','olja','rengör','list','kakel','stol','bord','dyna','parasoll','soffa','pall','lounge','clips','verktyg','tillbehör','fäste'], prefer=['grå','trä','wpc'], size=None),
  dict(k='rug', label='Ullmatta vid sittgruppen', kind='piece', qty=1, size=[s*1000 for s in (bbox('Ullmatta') or [5.6,5.5,0])[:2]]+[None],
-      cats=['newport','mjuk'], must=['matta'], any=['ull','wool','jute'], avoid=['badrum','dörr','gummi','under'], size_key='rug'),
+      cats=['newport','mjuk'], must=['matta'], any=['ull','wool','jute'], avoid=['badrum','dörr','gummi','under','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size_key='rug'),
  dict(k='sofa', label='Soffa · KIVIK, grön klädsel (2,4 m)', kind='piece', qty=1, size=[2280,950,830], ikea='KIVIK',
-      cats=['newport','mjuk','kungsangen'], any=['soffa','sofa'], must=['soffa'], avoid=['bädd','dyna','överdrag','ben','kudde','fåtölj','pall','barn','utomhus','möbelskydd','skydd','bordsskiva','matbord','hörn','modul'], prefer=['grön','ull','3-sits','4-sits','linne','sammet'], size_key='sofa'),
+      cats=['newport','mjuk','kungsangen'], any=['soffa','sofa'], must=['soffa'], avoid=['bädd','dyna','överdrag','ben','kudde','fåtölj','pall','barn','utomhus','möbelskydd','skydd','bordsskiva','matbord','hörn','modul','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['grön','ull','3-sits','4-sits','linne','sammet'], size_key='sofa'),
  dict(k='dining_table', label='Matbord · långbord för tio, såpad ek (2,6 m)', kind='piece', qty=1, size=[2600,1000,750],
-      cats=['newport','mjuk','kungsangen'], must=['bord'], any=['matbord','dining','långbord'], avoid=['soffbord','sidobord','avlastning','bordsben','duk','löpare','lampa','utomhus','barn','skiva','möbelskydd'], prefer=['ek','oak','plank'], size_key='table'),
+      cats=['newport','mjuk','kungsangen'], must=['bord'], any=['matbord','dining','långbord'], avoid=['soffbord','sidobord','avlastning','bordsben','duk','löpare','lampa','utomhus','barn','skiva','möbelskydd','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['ek','oak','plank'], size_key='table'),
  dict(k='dining_chair', label='Matstol · LISABO (×10)', kind='piece', qty=10, size=[450,510,780], ikea='LISABO',
-      cats=['newport','mjuk','kungsangen'], any=['matstol','stol'], avoid=['barstol','kontor','fåtölj','dyna','barn','utomhus','pall','gung','rull','möbelskydd','trädgård','set om','pinnstol'], prefer=['ek','trä','ask','böj','oak'], size_key='chair'),
+      cats=['newport','mjuk','kungsangen'], any=['matstol','stol'], avoid=['barstol','kontor','fåtölj','dyna','barn','utomhus','pall','gung','rull','möbelskydd','trädgård','set om','pinnstol','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['ek','trä','ask','böj','oak'], size_key='chair'),
  dict(k='coffee_table', label='Soffbord · runt, ek', kind='piece', qty=1, size=[900,900,400],
-      cats=['newport','mjuk','kungsangen'], must=['soffbord'], any=['rund','round','ø','ek','oak'], avoid=['utomhus','glas'], prefer=['ek','oak','rund','ø'], size_key='table'),
+      cats=['newport','mjuk','kungsangen'], must=['soffbord'], any=['rund','round','ø','ek','oak'], avoid=['utomhus','glas','skiva','underrede','ben ','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['ek','oak','rund','ø'], size_key='table'),
  dict(k='side_table', label='Brickbord · GLADOM', kind='piece', qty=1, size=[450,450,530], ikea='GLADOM',
-      cats=['newport','mjuk','kungsangen'], any=['sidobord','brickbord','avlastningsbord','småbord'], avoid=['utomhus','sängbord'], size_key='table'),
+      cats=['newport','mjuk','kungsangen'], any=['sidobord','brickbord','avlastningsbord','småbord'], avoid=['utomhus','sängbord','skiva','marmor','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['grön','green','metall','rund','ø'], size_key='table'),
  dict(k='reading_chair', label='Lässtol · POÄNG', kind='piece', qty=1, size=[680,820,1000], ikea='POÄNG',
-      cats=['newport','mjuk','kungsangen'], any=['fåtölj','lounge','läsfåtölj','armchair'], avoid=['överdrag','dyna','barn','utomhus','pall','kudde','möbelskydd','skydd','skinn','soffa','divan'], prefer=['ek','trä','ask','böj','lounge'], size_key='chair'),
+      cats=['newport','mjuk','kungsangen'], any=['fåtölj','lounge','läsfåtölj','armchair'], avoid=['överdrag','dyna','barn','utomhus','pall','kudde','möbelskydd','skydd','skinn','soffa','divan','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['ek','trä','ask','böj','lounge'], size_key='chair'),
  dict(k='floor_lamp', label='Golvlampa · LAUTERS', kind='piece', qty=1, size=[None,None,1490], ikea='LAUTERS',
-      cats=['lampemesteren','lampan','newport'], must=['golvlampa'], any=['trä','ask','ek','linne','tyg','skärm'], avoid=['utomhus','reservdel','skärm till','ljuskälla'], size_key='lamp'),
+      cats=['lampemesteren','lampan','newport'], must=['golvlampa'], any=['trä','ask','ek','linne','tyg','skärm'], avoid=['utomhus','reservdel','skärm till','ljuskälla','krom','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], prefer=['trä','ek','ask','linne','tyg','raw'], size_key='lamp'),
  dict(k='pendant', label='Pendel · veckad linneskärm (över matbordet)', kind='piece', qty=len([o for o in obj('Pendel') if 'skärm' in o['name']]) or 1, size=[790,790,None],
-      cats=['lampemesteren','lampan','newport'], any=['pendel','taklampa'], must_any2=['linne','plisse','plissé','veckad','tyg','pleat'], avoid=['ljuskälla','sladd','takkopp','reservdel','skärm till','utomhus'], size_key='lamp'),
+      cats=['lampemesteren','lampan','newport'], any=['pendel','taklampa'], must_any2=['linne','plisse','plissé','veckad','tyg','pleat'], prefer=['linne','plisse','plissé','veckad','pleat','natur','beige','vit'], avoid=['ljuskälla','sladd','takkopp','reservdel','skärm till','utomhus','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size_key='lamp'),
  dict(k='cushions', label='Soffkuddar (×3)', kind='piece', qty=3, size=[500,500,None],
-      cats=['gripsholm','newport','mjuk'], any=['kuddfodral','prydnadskudde','kudde'], avoid=['huvudkudde','sängkudde','dun','barn','utomhus','dyna'], size_key='cushion'),
+      cats=['gripsholm','newport','mjuk'], any=['kuddfodral','prydnadskudde','kudde'], avoid=['huvudkudde','sängkudde','dun','barn','utomhus','dyna','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size_key='cushion'),
  dict(k='bench_cushion', label='Bänkdyna · dimblå linne (fönsterbänk)', kind='piece', qty=1, size=[1860,None,None],
-      cats=['gripsholm','newport','mjuk'], any=['dyna','bänkdyna','sittdyna'], avoid=['stolsdyna barn','utomhus','hund'], size_key='cushion'),
+      cats=['gripsholm','newport','mjuk'], any=['dyna','bänkdyna','sittdyna'], avoid=['stolsdyna barn','utomhus','hund','outdoor','utemöbler','utesoffa','utomhus','trädgård','balkong'], size_key='cushion'),
 ]
 def text(r): return (r.get('title','')+' '+r.get('category','')+' '+r.get('material','')+' '+r.get('color','')).lower()
 def ok(r, t):
@@ -99,7 +99,7 @@ for t in T:
         sig = (p['merchant'], re.sub(r'\s+\d.*$', '', p['title'] or '')[:30])
         if sig in seen: continue
         seen.add(sig); top.append(p)
-        if len(top) == 3: break
+        if len(top) == 8: break
     out.append(dict(key=t['k'], label=t['label'], kind=t['kind'], m2=t.get('m2'), qty=t.get('qty'), size_target_mm=t.get('size'), ikea=t.get('ikea'),
                     candidates_total=len(pool), median_price_sek=median if pool else None, top=top))
 json.dump(dict(room='Djurö 4:147 · Sällskapsplanet (rumsstudie)', source_blend='Room study/Sällskapsplanet.blend', items=out), open('matches.json', 'w'), ensure_ascii=False, indent=1)

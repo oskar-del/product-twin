@@ -45,6 +45,18 @@ for it in d['items']:
         rows_f.append(dict(it=it, p=p, st=st, why=why, m2=m2, price=price, cost=cost))
     else:
         if st == 'gap': p = None
+        elif p and it['key'] != 'rug' and p.get('fit_err') is not None and p['fit_err'] <= .15:
+            # measured (product page or feed): the label follows the number
+            if st != 'good': count[st] -= 1; count['good'] += 1
+            st = 'good'; sz = ' × '.join(str(round(x / 10)) for x in (p.get('dims_mm') or [])[:2] if x)
+            COLOUR = {'sofa': 'grön'}
+            if it['key'] in COLOUR and COLOUR[it['key']] not in p['title'].lower():
+                count['good'] -= 1; count['standin'] += 1; st = 'standin'
+                why = 'Right size, but no green 3-seater of this size is in the graph; shown in ' + p['title'].split()[-1] + '.'
+                continue_why = True
+            if it['key'] == 'floor_lamp' and (p.get('dims_mm') or [0, 0, 0])[2]:
+                why = f"{round(p['dims_mm'][2] / 10)} cm tall, within {round(p['fit_err'] * 100)} % of the model’s lamp."
+            elif st == 'good': why = f"{sz} cm, within {round(p['fit_err'] * 100)} % of the model."
         cost = (p['price_sek'] * it['qty']) if p else 0; tot['piece'] += cost; comm += cost * RATE.get(p['merchant'], 0) / 100 if p else 0
         rows_p.append(dict(it=it, p=p, st=st, why=why, cost=cost))
 total = tot['finish'] + tot['piece']; n = len(d['items'])

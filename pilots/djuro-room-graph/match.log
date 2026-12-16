@@ -3,6 +3,7 @@
    golvpoolen      3209.0  fit=None  None (None)  Parkettgolv Berg & Berg  Norrlandsfuru XXL Lut Naturolja 2.0
    golvpoolen      3661.0  fit=None  None (None)  Parkettgolv Berg & Berg Norrlandsfuru XXL Obehandlad
    golvpoolen     18078.3  fit=None  None (None)  Trägolv DalaFloda HardPine Dolomit Borstat & Vittonat 1-Stavs Parkettg
+   golvpoolen     18603.0  fit=None  None (None)  Trägolv DalaFloda SoftPine Pearl, Hårdvaxoljad 1-Stav Furu Parkettgolv
 
 ## Innertak · vitlaserad furupanel  [139.64 m²]  candidates=0 median=None
 
@@ -10,68 +11,134 @@
    golvpoolen      1402.0  fit=None  [150, 150, 10] (title_regex:double_wd + category_default:FFE.SURFACE.FLOORING)  Marmor Arredo Verde Guatemala Grön Matt 15x15 cm
    golvpoolen      1399.0  fit=None  None (None)  Klinker Bricmate J36 Azul Olive Honed
    golvpoolen      1419.0  fit=None  [23, 48, 8] (title_regex:triple_wdh)  Kristallmosaik Arredo Blank 23x48x8 mm Moss Grön
+   golvpoolen      1436.0  fit=None  [30, 30, 10] (title_regex:double_wd + category_default:FFE.SURFACE.FLOORING)  Mosaik Marazzi Group Sistems Oliva Mosaic Grå 3x3 cm Matt
+   golvpoolen      1453.0  fit=None  None (None)  Klinker Bricmate J66 Azul Olive Honed
+   golvpoolen      1274.0  fit=None  None (None)  Klinker Bricmate J33 Azul Olive Honed
+   golvpoolen       881.0  fit=None  None (None)  Klinker Bricmate J1515 Azul Olive Honed
+   golvpoolen       733.0  fit=None  [300, 600, 10] (title_regex:double_wd + category_default:FFE.SURFACE.FLOORING)  Klinker Coem Ceramiche Brit Stone Ocean Grön 30x60 cm
 
 ## Bänkskiva · slipad kalksten  [6.0 m²]  candidates=15 median=1049.0
    golvpoolen      1049.0  fit=None  None (None)  Klinker Bricmate J1515 LIMESTONE SELECT CLASSIC HONED
    golvpoolen      1049.0  fit=None  None (None)  Klinker Bricmate J66 LIMESTONE SELECT CLASSIC HONED
    golvpoolen      1049.0  fit=None  None (None)  Klinker Bricmate J33 LIMESTONE SELECT CLASSIC HONED
+   golvpoolen      1049.0  fit=None  None (None)  Klinker Bricmate J36 LIMESTONE SELECT CLASSIC HONED
+   golvpoolen      1049.0  fit=None  None (None)  Klinker Bricmate J26 LIMESTONE SELECT CLASSIC HONED
+   golvpoolen       975.0  fit=None  [60, 35, 10] (title_regex:double_wd + category_default:FFE.SURFACE.FLOORING)  Trappnos Kährs 60x35 mm Ek Nouveau Snow/limestone
+   golvpoolen      1322.0  fit=None  None (None)  Klinker Bricmate J073 LIMESTONE SELECT CLASSIC MATT
+   golvpoolen      1743.0  fit=None  None (None)  Parkettgolv Kährs Limestone Vit Mattlackad Borstad Ek 3-stav
 
 ## Däck · vädergrå trall  [56.7 m²]  candidates=38 median=289.0
    golvpoolen       289.0  fit=None  None (None)  Golvplatta Hestraplattan Universa Iron Ore
    golvpoolen       229.0  fit=None  None (None)  Golvplatta Hestraplattan Deck 45 Soft
    golvpoolen       219.0  fit=None  None (None)  Golvplatta Hestraplattan Woodlook Dark Oak Golvtrall i Plast
+   golvpoolen       219.0  fit=None  None (None)  Golvplatta Hestraplattan WoodLook Elegance Golvtrall i Plast
+   golvpoolen       199.0  fit=None  None (None)  Golvplatta Hestraplattan Hestra Elegance Golvtrall i Plast
+   golvpoolen       510.0  fit=None  None (None)  Bamburegel Dasso XTR-regel
+   golvpoolen        39.5  fit=None  None (None)  Förankringssats Hestraplattan 5-pack
+   golvpoolen       849.0  fit=None  None (None)  Bambutrall Dasso XTR Golvtrall med Rillad Yta
 
 ## Ullmatta vid sittgruppen  [×1]  candidates=667 median=8395.0
    mjuk           31066.0  fit=0.281  [3000, 5000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Layered Röllakan Ruth ullmatta 300 x 500 cm Almond
    mjuk            9314.0  fit=0.371  [3000, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Decotique Checks ullmatta 300 x 400 cm beige
    mjuk            9516.0  fit=0.371  [3000, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Layered Classic Solid Wool ullmatta 300 x 400 cm Bone White
+   mjuk           10390.0  fit=0.371  [3000, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Ullmatta 300 x 400 cm grå
+   mjuk           11385.0  fit=0.371  [3000, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Rugvista Premium Handloom Velvet ullmatta 300 x 400 cm vit
+   mjuk            5170.0  fit=0.371  [3000, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Layered Wool Border matta 300 x 400 cm
+   mjuk           13456.0  fit=0.376  [2950, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Layered Wool Border ullmatta 295 x 400 cm Bone White
+   mjuk           13456.0  fit=0.371  [3000, 4000, 12] (title_regex:double_wd + category_default:FFE.TEXTILES.RUG)  Layered Erik Bratsberg Lozza ullmatta 300 x 400 cm Teal
 
-## Soffa · KIVIK, grön klädsel (2,4 m)  [×1]  candidates=464 median=22795.0
+## Soffa · KIVIK, grön klädsel (2,4 m)  [×1]  candidates=394 median=21995.0
    mjuk           24950.0  fit=None  None (None)  Meridiani 4-sits soffa grön
    mjuk           15400.0  fit=None  None (None)  Amande 3-sits divansoffa grön
    mjuk            5439.0  fit=None  None (None)  Chesterfield Lyx 3-sits sammetssoffa ljusbeige
+   mjuk           21998.0  fit=None  None (None)  NaughtOne Fiji 3-sits soffa orange
+   mjuk           21434.0  fit=None  None (None)  ikimakee Kamu 3-sits soffa med öppet avslut grå
+   mjuk           20790.0  fit=None  None (None)  Hakola Lazy 4-sits divansoffa grå
+   mjuk           20270.0  fit=None  None (None)  Gärsnäs Kvilt 3-sitssoffa grå
+   mjuk           20270.0  fit=None  None (None)  Bolia Scandinavia 3-sits divansoffa grå
 
-## Matbord · långbord för tio, såpad ek (2,6 m)  [×1]  candidates=396 median=11195.0
+## Matbord · långbord för tio, såpad ek (2,6 m)  [×1]  candidates=352 median=7759.0
    newport        18495.0  fit=0.113  [2500, 1300, 750] (title_regex:double_wd + proxy_category_default_height (reconciled 2026-09-21))  Trent förlängningsbart matbord antikgrå 130-250x130cm
    newport        19995.0  fit=0.059  [2400, 1100, 750] (title_regex:double_wd + proxy_category_default_height (reconciled 2026-09-21))  Hunter matbord antikgrå 240x110cm
    newport        19995.0  fit=0.059  [2400, 1100, 750] (title_regex:double_wd + proxy_category_default_height (reconciled 2026-09-21))  Hunter matbord svart 240x110cm
+   newport        21995.0  fit=0.059  [2400, 1100, 750] (title_regex:double_wd + proxy_category_default_height (reconciled 2026-09-21))  Hunter matbord ivory mist 240x110cm
+   newport        21995.0  fit=0.088  [2400, 1100, None] (title)  Hunter Slim matbord svart 240×110 cm
+   mjuk            4653.0  fit=0.236  [1150, 1150, 750] (title_regex:diameter + category_default:FFE.TABLE.DINING)  Hübsch Ground bord ø 115 cm ek
+   mjuk            5710.0  fit=0.226  [1100, 1100, 750] (title_regex:diameter + category_default:FFE.TABLE.DINING)  Laitala rokoko förlängningsbart matbord Ø 110 cm
+   mjuk            5627.0  fit=0.219  [970, 970, 750] (title_regex:diameter + category_default:FFE.TABLE.DINING)  Vintage bord ø 97 cm gul
 
-## Matstol · LISABO (×10)  [×10]  candidates=756 median=4400.0
+## Matstol · LISABO (×10)  [×10]  candidates=721 median=4658.0
    mjuk            4403.0  fit=None  None (None)  Artek Domus stol vit / silver
+   mjuk            5128.0  fit=None  None (None)  Magnus Olesen Freya Two matstol ek
    newport         3990.0  fit=None  None (None)  Newport Cross matstol burnt oak
    newport         3990.0  fit=None  None (None)  Newport Cross matstol drifted oak
+   mjuk            3890.0  fit=None  None (None)  UMAGE A Conversation Piece stol ek
+   mjuk            3885.0  fit=None  None (None)  Kristina Dam Studio Outline stol ek
+   newport         5695.0  fit=None  None (None)  Enjoy matstol peek taupe
+   mjuk            2849.0  fit=None  None (None)  Andersen AC2 karmstol ek
 
-## Soffbord · runt, ek  [×1]  candidates=145 median=10695.0
+## Soffbord · runt, ek  [×1]  candidates=143 median=10695.0
    mjuk            2788.0  fit=0.037  [850, 850, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  Sofacompany Carlo soffbord ø 85 cm ek
    mjuk            2531.0  fit=0.0  [900, 900, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  Decotique Eden soffbord ø 90 cm mörkbrun ek
    mjuk            2117.0  fit=0.037  [850, 850, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  Mio Astrid soffbord ø 85 cm ek
+   mjuk            1211.0  fit=0.0  [900, 900, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  Sofacompany Hubert soffbord ø 90 cm ek
+   mjuk            3422.0  fit=0.0  [900, 900, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  Hakola Round soffbord ø 90 cm svart
+   mjuk            2590.0  fit=0.0  [900, 900, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  FeelDesign Lidhem soffbord ø 90 cm
+   mjuk            2538.0  fit=0.0  [900, 900, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  FeelDesign Solo soffbord ø 90 cm svart
+   mjuk            2278.0  fit=0.0  [900, 900, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  Kopparbo sofabord ø 90 cm valnöt
 
-## Brickbord · GLADOM  [×1]  candidates=531 median=11295.0
-   mjuk            1048.0  fit=0.013  [450, 450, 550] (title_regex:double_wd + category_default:FFE.TABLE.SIDE)  Marcus sidobord 45 x 45 cm
+## Brickbord · GLADOM  [×1]  candidates=432 median=9995.0
+   mjuk             702.0  fit=0.013  [450, 450, 550] (title_regex:double_wd + category_default:FFE.TABLE.SIDE)  Marcus sidobord 45 x 45 cm
    mjuk            3954.0  fit=0.087  [500, 500, 550] (title_regex:diameter + category_default:FFE.TABLE.SIDE)  Audo Copenhagen sidobord ø 50 cm ek
    mjuk            3874.0  fit=0.057  [480, 480, 550] (title_regex:diameter + category_default:FFE.TABLE.SIDE)  Klassiskt sidobord ø 48 cm vit
+   mjuk            2062.0  fit=0.087  [500, 500, 550] (title_regex:diameter + category_default:FFE.TABLE.SIDE)  Hillerstorp Leicester sidobord ø 50 cm
+   mjuk            1295.0  fit=0.087  [400, 400, 550] (title_regex:diameter + category_default:FFE.TABLE.SIDE)  FeelDesign PB sidobord ø 40 cm
+   mjuk             988.0  fit=0.087  [400, 400, 550] (title_regex:diameter + category_default:FFE.TABLE.SIDE)  FeelDesign Zet sidobord ø 40 cm svart
+   mjuk             848.0  fit=0.304  [600, 600, 400] (title_regex:diameter + category_default:FFE.TABLE.COFFEE)  D600 runt sidobord ø 60 cm
+   newport         7395.0  fit=0.378  [650, 650, 400] (title_regex:double_wd + proxy_category_default_height (reconciled 2026-09-21))  Carlisle sidobord silver back 65x65cm
 
-## Lässtol · POÄNG  [×1]  candidates=714 median=10495.0
+## Lässtol · POÄNG  [×1]  candidates=638 median=10348.0
    mjuk            6376.0  fit=None  None (None)  Dan-Form Crib loungestol svart / ek
    newport         9979.0  fit=None  None (None)  Colony loungestol honey
    newport        11795.0  fit=None  None (None)  Madison lounge fåtölj grey lacak
+   mjuk            5866.0  fit=None  None (None)  Martela Softline Basket fåtölj
+   newport        14895.0  fit=None  None (None)  April loungefåtölj black pearl/mässing
+   newport        14895.0  fit=None  None (None)  April loungefåtölj olive/mässing
+   newport        14895.0  fit=None  None (None)  April loungefåtölj olive/svart
+   newport        14895.0  fit=None  None (None)  April loungefåtölj rosewater/mässing
 
-## Golvlampa · LAUTERS  [×1]  candidates=396 median=6502.0
+## Golvlampa · LAUTERS  [×1]  candidates=383 median=6502.0
    lampemesteren   7160.0  fit=0.007  [300, 300, 1500] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.FLOOR)  Hashira Golvlampa Ø30 Raw - Audo Copenhagen - Vardagsrum - Design - Ty
-   lampemesteren   7850.0  fit=0.007  [160, 160, 1500] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.FLOOR)  Bestlite BL3 Golvlampa Ø16 Krom/Svart - GUBI - Vardagsrum - Design - M
    lampemesteren   3755.0  fit=0.007  [300, 300, 1500] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.FLOOR)  Ro golvlampa Ø30 – Handgjord Made By Hand - Vardagsrum - Vintage / ret
+   lampemesteren   6570.0  fit=None  None (None)  Coquillage golvlampa, linne natur/trä - MARKET SET - Vardagsrum - Desi
+   lampemesteren   2185.0  fit=None  None (None)  Alba golvlampa, linne, natur, höjd 72 cm - Watt & Veke - Sovrum - Desi
+   lampemesteren   6399.0  fit=None  None (None)  Soft golvlampa, natur/brons, höjd 149,5 cm, linne – Belid - Sovrum - S
+   lampemesteren   6399.0  fit=None  None (None)  Soft golvlampa, vit/brons, höjd 149,5 cm, linne – Belid - Sovrum - Ska
+   lampemesteren   6399.0  fit=None  None (None)  Soft golvlampa, vit/sandfärgad, höjd 149,5 cm, linne – Belid - Sovrum 
+   lampemesteren   5089.0  fit=None  None (None)  Lines Floor LED-golvlampa, ek/grafit, CCT, 140 cm – PURE PURE Lines Fl
 
 ## Pendel · veckad linneskärm (över matbordet)  [×2]  candidates=204 median=6010.0
-   lampemesteren   6209.0  fit=0.038  [820, 820, 300] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.PENDANT)  Under The Bell Taklampa Ø82 Black - Muuto - Matsal - Tyg / textil
    lampemesteren   4895.0  fit=0.013  [800, 800, 120] (title_regex:diameter + category_default:ELECTRICAL.LUMINAIRES.CEILING)  Anna taklampa, vit, Ø80 cm, 4 lampor, linne – Watt &amp; Veke Watt & V
+   lampemesteren   2679.0  fit=0.013  [800, 800, 120] (title_regex:diameter + category_default:ELECTRICAL.LUMINAIRES.CEILING)  Boho-taklampa, beige/jute, Ø 80 cm, textil, E27 – Duolla - Hall - Tyg 
+   lampemesteren   6209.0  fit=0.038  [820, 820, 300] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.PENDANT)  Under The Bell Taklampa Ø82 Black - Muuto - Matsal - Tyg / textil
    lampemesteren   9180.0  fit=0.013  [780, 780, 300] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.PENDANT)  Flying Ø78 LED Taklampa Golden Sand - Made By Hand - Sovrum - Tyg / te
+   lampemesteren   9180.0  fit=0.013  [780, 780, 300] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.PENDANT)  Flying Ø78 LED Taklampa Ivory White - Made By Hand - Sovrum - Tyg / te
+   lampemesteren   9180.0  fit=0.013  [780, 780, 300] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.PENDANT)  Flying Ø78 LED Taklampa Haze Blue - Made By Hand - Sovrum - Tyg / text
+   lampemesteren   9180.0  fit=0.013  [780, 780, 300] (title_regex:diameter_bare_cm_by_magnitude + category_default:ELECTRICAL.LUMINAIRES.PENDANT)  Flying Ø78 LED Taklampa Light Terracotta - Made By Hand - Sovrum - Tyg
+   lampemesteren   2330.0  fit=0.013  [800, 800, 120] (title_regex:diameter + category_default:ELECTRICAL.LUMINAIRES.CEILING)  Boho-taklampa, jute/jute, Ø 80 cm, textil, E27 – Duolla - Hall - Tyg /
 
 ## Soffkuddar (×3)  [×3]  candidates=850 median=849.0
    newport          799.0  fit=0.0  [500, 500, 150] (description_regex:double_wd + category_default:FFE.TEXTILES.CUSHION)  Wondrous kuddfodral pewter
    newport          749.0  fit=0.0  [500, 500, 150] (description_regex:double_wd + category_default:FFE.TEXTILES.CUSHION)  Nopal kuddfodral indigo
    newport          999.0  fit=0.0  [500, 500, 150] (title_regex:double_wd_cm_assumed + category_default:FFE.TEXTILES.CUSHION)  Harris tweed kuddfodral simply camel 50x50
+   mjuk             614.0  fit=0.0  [500, 500, 150] (title_regex:double_wd + category_default:FFE.TEXTILES.PILLOW)  Lexington Emboidery Striped 50 x 50 cm kudde, set om 2
+   newport          429.0  fit=0.0  [500, 500, 150] (description_regex:double_wd + category_default:FFE.TEXTILES.CUSHION)  Kuddfodral chandra amber
+   newport          429.0  fit=0.0  [500, 500, 150] (description_regex:double_wd + category_default:FFE.TEXTILES.CUSHION)  Kuddfodral lines amber
+   newport          429.0  fit=0.0  [500, 500, 150] (description_regex:double_wd + category_default:FFE.TEXTILES.CUSHION)  Kuddfodral posy gul
+   newport          429.0  fit=0.0  [500, 500, 150] (description_regex:double_wd + category_default:FFE.TEXTILES.CUSHION)  Kuddfodral tamarind aubergine
 
-## Bänkdyna · dimblå linne (fönsterbänk)  [×1]  candidates=16 median=859.0
-   mjuk            1013.0  fit=0.597  [750, 750, None] (title)  Fritab Royal Ken sittdyna 75 × 75 cm
-   newport          859.0  fit=None  None (None)  Marbella karmstol dyna off-white
-   newport          895.0  fit=None  None (None)  Ellen stolsdyna grå
+## Bänkdyna · dimblå linne (fönsterbänk)  [×1]  candidates=4 median=6086.0
+   newport         6086.0  fit=None  None (None)  Wingchair kubu grå inkl dyna OUTLET
+   newport         8695.0  fit=None  None (None)  Wingchair kubu grå inkl dyna
+   mjuk             430.0  fit=None  None (None)  Sofacompany Jordan sittdyna Blue Grey, set om2
+   mjuk             368.0  fit=None  None (None)  Sofacompany Jordan sittdyna gråbeige, set om 2

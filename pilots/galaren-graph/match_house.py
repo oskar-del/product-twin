@@ -21,6 +21,7 @@ def price(r):
 def text(r): return (r.get('title', '') + ' ' + r.get('category', '') + ' ' + r.get('material', '') + ' ' + r.get('color', '')).lower()
 IN = ['newport', 'mjuk', 'kungsangen']; OUT = ['vidaxl-outdoor']; LAMP = ['lampemesteren', 'lampan', 'newport']; BATH = ['golvpoolen']
 NOFURN = ['möbelskydd', 'skydd', 'överdrag', 'reservdel', 'barn', 'docka']
+OUTW = ['outdoor', 'utemöbler', 'utesoff', 'trädgård', 'balkong']
 R = {  # type: cats, must(all), any(one), avoid, prefer, default height mm
  'bed': (IN, [], ['säng', 'kontinental', 'ramsäng'], ['bäddsoffa', 'sänggavel', 'ben ', 'sängben', 'överkast', 'lakan', 'madrassöverdrag', 'bäddmadrass', 'barn', 'våningssäng', 'kudde', 'bord', 'lampa'], ['kontinental', 'ramsäng'], 1100),
  'nightstand': (IN, [], ['sängbord', 'nattduksbord'], ['lampa', 'hylla', 'valet', 'vägg'], ['ek', 'trä'], 550),
@@ -39,7 +40,7 @@ R = {  # type: cats, must(all), any(one), avoid, prefer, default height mm
  'dining': (IN, ['bord'], ['matbord'], ['soffbord', 'sidobord', 'bordsben', 'skiva', 'utomhus', 'duk', 'löpare', 'lampa'], ['ek'], 750),
  'sofa_l': (IN, [], ['hörnsoffa', 'divansoffa', 'schäslong'], NOFURN + ['bäddsoffa', 'dyna', 'kudde', 'utomhus', 'modul ', 'ben'], ['linne', 'ull', 'bouclé'], 800),
  'sofa': (IN, ['soffa'], ['3-sits', '3 sits', 'tresits', '3-sitsig'], NOFURN + ['bäddsoffa', 'dyna', 'kudde', 'utomhus', 'hörn', 'divan', 'ben'], ['linne', 'ull'], 800),
- 'coffeetable': (IN, ['soffbord'], [], ['utomhus', 'glas'], ['ek', 'valnöt'], 400),
+ 'coffeetable': (IN, ['soffbord'], [], ['utomhus', 'glas', 'skiva', 'underrede'], ['ek', 'valnöt'], 400),
  'sideboard': (IN, [], ['sideboard', 'skänk', 'byrå'], ['sängbord', 'tv'], ['valnöt', 'ek'], 750),
  'tvbench': (IN, [], ['tv-bänk', 'tv-möbel', 'mediabänk', 'tvbänk', 'tv bänk'], [], ['ek', 'valnöt'], 500),
  'bookcase': (IN, [], ['bokhylla'], ['vägghylla', 'hyllplan', 'konsol', 'skohylla', 'kryddhylla'], ['ek'], 2000),
@@ -84,6 +85,7 @@ def pool_for(key, rule):
             if must and not all(m in s for m in must): continue
             if any_ and not any(a in s for a in any_): continue
             if any(a in s for a in avoid): continue
+            if c != 'vidaxl-outdoor' and key not in ('odining', 'lounger', 'osofa', 'hottub', 'plant') and any(a in s for a in OUTW): continue
             pr = price(r)
             if not pr or pr < 50: continue
             dm, tier = dims(r, c)
@@ -102,7 +104,7 @@ def best(t, w, d):
         sc.append(((round(f, 1) if f is not None else 9), -p['prefer_hits'], abs(p['price_sek'] - med), p, f))
     sc.sort(key=lambda x: x[:3])
     top = []
-    for x in sc[:4]:
+    for x in sc[:8]:
         q = dict(x[3]); q['fit_err'] = x[4]; top.append(q)
     return top, len(pool)
 house = []
