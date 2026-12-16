@@ -14,7 +14,7 @@ STATUS_EN = {  # good | standin | gap, with reason
  'sofa': ('size', 'Green four-seat sofa. The merchant states no size, so it cannot be placed to scale yet.'),
  'dining_table': ('good', '240 × 110 cm, within 6 % of the model’s table. Seats ten with the ends.'),
  'dining_chair': ('size', 'Wooden dining chair; no merchant-stated size, so fit is by type only.'),
- 'coffee_table': ('good', 'Round oak table, Ø 90 cm: the model’s size.'),
+ 'coffee_table': ('good', 'Round oak table, Ø 85 cm: within 6 % of the model.'),
  'side_table': ('good', '45 × 45 cm: within 2 % of GLADOM.'),
  'reading_chair': ('size', 'Low wood-frame lounge chair; no stated size.'),
  'floor_lamp': ('good', 'Ø 30 cm textile shade on a wood stand, 150 cm: LAUTERS’ height.'),
@@ -32,7 +32,7 @@ STATUS = {
  'sofa': ('size', 'Grön fyrsitssoffa. Butiken anger inga mått, så den kan inte placeras skalenligt ännu.'),
  'dining_table': ('good', '240 × 110 cm, inom 6 % av modellens bord. Tio platser med kortsidorna.'),
  'dining_chair': ('size', 'Stol i trä; butiken anger inga mått.'),
- 'coffee_table': ('good', 'Runt ekbord, Ø 90 cm: modellens mått.'),
+ 'coffee_table': ('good', 'Runt ekbord, Ø 85 cm, inom 6 % av modellens bord.'),
  'side_table': ('good', '45 × 45 cm, inom 2 % av modellens brickbord.'),
  'reading_chair': ('size', 'Låg loungestol med träram; inga angivna mått.'),
  'floor_lamp': ('good', 'Textilskärm Ø 30 cm på trästativ, 150 cm hög.'),
@@ -47,6 +47,7 @@ LBL_SV = {'floor':'Golv · breda furutiljor','ceiling':'Innertak · vitlaserad f
 
 def pick(it):
     if it['kind'] == 'finish': return it.get('live_pick')
+    if 'live_pick' in it: return it['live_pick']
     if not it['top']: return None
     fits = [p for p in it['top'] if p['fit_err'] is not None]
     return min(fits, key=lambda p: p['fit_err']) if fits else it['top'][0]

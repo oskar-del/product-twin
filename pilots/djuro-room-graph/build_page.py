@@ -14,7 +14,7 @@ STATUS = {  # good | standin | gap, with reason
  'sofa': ('size', 'Green four-seat sofa. The merchant states no size, so it cannot be placed to scale yet.'),
  'dining_table': ('good', '240 × 110 cm, within 6 % of the model’s table. Seats ten with the ends.'),
  'dining_chair': ('size', 'Wooden dining chair; no merchant-stated size, so fit is by type only.'),
- 'coffee_table': ('good', 'Round oak table, Ø 90 cm: the model’s size.'),
+ 'coffee_table': ('good', 'Round oak table, Ø 85 cm: within 6 % of the model.'),
  'side_table': ('good', '45 × 45 cm: within 2 % of GLADOM.'),
  'reading_chair': ('size', 'Low wood-frame lounge chair; no stated size.'),
  'floor_lamp': ('good', 'Ø 30 cm textile shade on a wood stand, 150 cm: LAUTERS’ height.'),
@@ -25,6 +25,7 @@ STATUS = {  # good | standin | gap, with reason
 LABEL = {'good': 'Matches', 'standin': 'Stand-in', 'size': 'Size unknown', 'gap': 'No match'}
 def pick(it):
     if it['kind'] == 'finish': return it.get('live_pick')
+    if 'live_pick' in it: return it['live_pick']
     if not it['top']: return None
     fits = [p for p in it['top'] if p['fit_err'] is not None]
     return min(fits, key=lambda p: p['fit_err']) if fits else it['top'][0]
